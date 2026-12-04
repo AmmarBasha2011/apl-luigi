@@ -24,7 +24,7 @@ pip install luigi
 
 ## الكلمات اللي بتضيفها
 
-**1345 عنصراً عربياً** (الدوال: 1234، الثوابت: 111).
+**1301 عنصراً عربياً** (الدوال: 1190، الثوابت: 111).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -528,33 +528,6 @@ pip install luigi
 | `لويجي_كمدلين_بارسير_كمدلين_بارسير_جلوبال_ينستانك` | `luigi.cmdline_parser.CmdlineParser.global_instance` | دالة |
 | `لويجي_كمدلين_لويجي_شغّل` | `luigi.cmdline.luigi_run` | دالة |
 | `لويجي_كمدلين_لويجيد` | `luigi.cmdline.luigid` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_اتوميك_ازور_بلوب_ملف` | `luigi.contrib.azureblob.AtomicAzureBlobFile` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_اتوميك_ازور_بلوب_ملف_موف_إلى_فينال_ديستيناتيون` | `luigi.contrib.azureblob.AtomicAzureBlobFile.move_to_final_destination` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_تارجيت` | `luigi.contrib.azureblob.AzureBlobTarget` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_تارجيت_افتح` | `luigi.contrib.azureblob.AzureBlobTarget.open` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت` | `luigi.contrib.azureblob.AzureBlobClient` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_إنشاء_كونتينير` | `luigi.contrib.azureblob.AzureBlobClient.create_container` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_احذف` | `luigi.contrib.azureblob.AzureBlobClient.remove` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_احذف_كونتينير` | `luigi.contrib.azureblob.AzureBlobClient.delete_container` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_انسخ` | `luigi.contrib.azureblob.AzureBlobClient.copy` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_بلوب_كلينت` | `luigi.contrib.azureblob.AzureBlobClient.blob_client` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_دونلود_اس_بايتات` | `luigi.contrib.azureblob.AzureBlobClient.download_as_bytes` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_دونلود_اس_ملف` | `luigi.contrib.azureblob.AzureBlobClient.download_as_file` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_رينام_دونت_موف` | `luigi.contrib.azureblob.AzureBlobClient.rename_dont_move` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_سبليتفيليباث` | `luigi.contrib.azureblob.AzureBlobClient.splitfilepath` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_كونتينير_كلينت` | `luigi.contrib.azureblob.AzureBlobClient.container_client` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_مكدير` | `luigi.contrib.azureblob.AzureBlobClient.mkdir` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_موف` | `luigi.contrib.azureblob.AzureBlobClient.move` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_وبلود` | `luigi.contrib.azureblob.AzureBlobClient.upload` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_يسدير` | `luigi.contrib.azureblob.AzureBlobClient.isdir` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ازور_بلوب_كلينت_يكسيستس` | `luigi.contrib.azureblob.AzureBlobClient.exists` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ريدابل_ازور_بلوب_ملف` | `luigi.contrib.azureblob.ReadableAzureBlobFile` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ريدابل_ازور_بلوب_ملف_أغلق` | `luigi.contrib.azureblob.ReadableAzureBlobFile.close` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ريدابل_ازور_بلوب_ملف_ابحث` | `luigi.contrib.azureblob.ReadableAzureBlobFile.seek` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ريدابل_ازور_بلوب_ملف_اقرأ` | `luigi.contrib.azureblob.ReadableAzureBlobFile.read` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ريدابل_ازور_بلوب_ملف_ريدابل` | `luigi.contrib.azureblob.ReadableAzureBlobFile.readable` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ريدابل_ازور_بلوب_ملف_سيكابل` | `luigi.contrib.azureblob.ReadableAzureBlobFile.seekable` | دالة |
-| `لويجي_كونتريب_ازوريبلوب_ريدابل_ازور_بلوب_ملف_وريتابل` | `luigi.contrib.azureblob.ReadableAzureBlobFile.writable` | دالة |
 | `لويجي_كونتريب_باتش_باتش_تاسك` | `luigi.contrib.batch.BatchTask` | دالة |
 | `لويجي_كونتريب_باتش_باتش_تاسك_شغّل` | `luigi.contrib.batch.BatchTask.run` | دالة |
 | `لويجي_كونتريب_باتش_باتش_جوب_استثناء` | `luigi.contrib.batch.BatchJobException` | دالة |
@@ -714,23 +687,6 @@ pip install luigi
 | `لويجي_كونتريب_جكس_اتوميك_GCS_ملف_موف_إلى_فينال_ديستيناتيون` | `luigi.contrib.gcs.AtomicGCSFile.move_to_final_destination` | دالة |
 | `لويجي_كونتريب_جكس_يس_خطأ_5_كسكس` | `luigi.contrib.gcs.is_error_5xx` | دالة |
 | `لويجي_كونتريب_جكس_ينفاليد_احذف_استثناء` | `luigi.contrib.gcs.InvalidDeleteException` | دالة |
-| `لويجي_كونتريب_داتابروك_إنشاء_داتابروك_كلوستير_تاسك` | `luigi.contrib.dataproc.CreateDataprocClusterTask` | دالة |
-| `لويجي_كونتريب_داتابروك_إنشاء_داتابروك_كلوستير_تاسك_شغّل` | `luigi.contrib.dataproc.CreateDataprocClusterTask.run` | دالة |
-| `لويجي_كونتريب_داتابروك_إنشاء_داتابروك_كلوستير_تاسك_كومبليت` | `luigi.contrib.dataproc.CreateDataprocClusterTask.complete` | دالة |
-| `لويجي_كونتريب_داتابروك_احذف_داتابروك_كلوستير_تاسك` | `luigi.contrib.dataproc.DeleteDataprocClusterTask` | دالة |
-| `لويجي_كونتريب_داتابروك_احذف_داتابروك_كلوستير_تاسك_شغّل` | `luigi.contrib.dataproc.DeleteDataprocClusterTask.run` | دالة |
-| `لويجي_كونتريب_داتابروك_احذف_داتابروك_كلوستير_تاسك_كومبليت` | `luigi.contrib.dataproc.DeleteDataprocClusterTask.complete` | دالة |
-| `لويجي_كونتريب_داتابروك_جلب_داتابروك_كلينت` | `luigi.contrib.dataproc.get_dataproc_client` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_أساس_تاسك` | `luigi.contrib.dataproc.DataprocBaseTask` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_أساس_تاسك_انتظار_فور_جوب` | `luigi.contrib.dataproc.DataprocBaseTask.wait_for_job` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_أساس_تاسك_سوبميت_بيسبارك_جوب` | `luigi.contrib.dataproc.DataprocBaseTask.submit_pyspark_job` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_أساس_تاسك_سوبميت_جوب` | `luigi.contrib.dataproc.DataprocBaseTask.submit_job` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_أساس_تاسك_سوبميت_سبارك_جوب` | `luigi.contrib.dataproc.DataprocBaseTask.submit_spark_job` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_بيسبارك_تاسك` | `luigi.contrib.dataproc.DataprocPysparkTask` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_بيسبارك_تاسك_شغّل` | `luigi.contrib.dataproc.DataprocPysparkTask.run` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_سبارك_تاسك` | `luigi.contrib.dataproc.DataprocSparkTask` | دالة |
-| `لويجي_كونتريب_داتابروك_داتابروك_سبارك_تاسك_شغّل` | `luigi.contrib.dataproc.DataprocSparkTask.run` | دالة |
-| `لويجي_كونتريب_داتابروك_ضبط_داتابروك_كلينت` | `luigi.contrib.dataproc.set_dataproc_client` | دالة |
 | `لويجي_كونتريب_داتادوج_متري_داتادوج` | `luigi.contrib.datadog_metric.datadog` | دالة |
 | `لويجي_كونتريب_داتادوج_متري_داتادوج_ميتريكس_كوليكتور` | `luigi.contrib.datadog_metric.DatadogMetricsCollector` | دالة |
 | `لويجي_كونتريب_داتادوج_متري_داتادوج_ميتريكس_كوليكتور_هاندل_تاسك_دون` | `luigi.contrib.datadog_metric.DatadogMetricsCollector.handle_task_done` | دالة |
